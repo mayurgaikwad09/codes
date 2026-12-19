@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .container{
+       height: auto;
+       width: auto;
+       position: relative;
+    }
+
+   .tree img {
+    width: 300px;
+    height: auto;
+   }
+
+   .tree{
+    display: flex;
+   justify-content: center;
+   margin-top: 250px;
+   }
+
+.star {
+    position: fixed;
+    top: 0;
+    right: 610px;
+    transition: 2s linear;
+}
+
+.star:hover{
+    transform: translateY(210px);
+}
+
+
+   .box1{
+     position: fixed;
+    bottom: 0;
+    right: 450px;   
+    transition: 2s linear;
+   }
+
+   .box1:hover{
+transform: translate(300px);
+   }
+
+
+   .box2{
+    position: fixed;
+    bottom: 0;
+    left: 450px;   
+    transition: 2s linear;
+   }
+
+   .box2:hover{
+  transform: translateY(-300px);
+
+   }
+
+   .box3{
+        position: fixed;
+    bottom: 0;
+    left: 400px;   
+    transition: 5s linear;
+   }
+
+   .box3:hover{
+  transform: translateY(-300px);
+   }
+
+   .box4{
+      position: fixed;
+    bottom: 0;
+    right: 390px;   
+    transition: 5s linear;
+   }
+
+   .box4:hover{
+    transform: translateY(-400px);
+   }
+
+</style>
+<body>  
+    <div class="container">
+    <div class="tree">
+        <img src="./tree.png" alt="tree">
+    </div>
+
+     <div class="box1">
+         <img src="./giftred.png" alt="redbox" height="70px" width="70px">
+    </div> 
+ 
+    <div class="box2">
+         <img src="./giftgolden.png" alt="goldenbox" height="70px" width="70px">
+    </div>
+ 
+    
+    <div class="box3">
+         <img src="./giftpink.png" alt="pinkbox" height="70px" width="70px">
+    </div>
+
+    <div class="box4">
+         <img src="./giftyellow.png" alt="yellowbox" height="70px" width="70px">
+    </div>
+
+    <div class="star">
+         <img src="./star.png" alt="start" height="40px" width="40px">
+    </div> 
+    </div> 
+</body>
+</html>
